@@ -20,5 +20,6 @@ The first time you paste code, the browser may block it and ask you to type `all
 ## FAQ
 Will this work on a phone?
 -NO.
+
 Will my account get flagged?
 -NO.
