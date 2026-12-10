@@ -1,5 +1,5 @@
 # skipeval
-A script to automate lecturer evaluation on the GCTU SIP instead of spending 20 minutes plus cycling through excellent, good and whataver.
+A script to automate lecturer evaluation on the GCTU SIP instead of spending 20 minutes plus cycling through excellent, good and whatever.
 
 ## Quick start
 1. Open the [evaluation]([google.com](https://gctusip.gctu.edu.gh/#/courses/evaluation)) form.
