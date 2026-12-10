@@ -11,10 +11,12 @@ A script to automate lecturer evaluation on the GCTU SIP instead of spending 20 
 - Or right-click anywhere on the page → **Inspect** → click the **Console** tab.
 
 The first time you paste code, the browser may block it and ask you to type `allow pasting`. Type it, press Enter, then paste the script again.
+
 3. Copy everything in [`eval.js`](eval.js) and paste it into the Console.
 4. Press **Enter**.
 5. Wait until the Console prints `found X dropdowns, filled X, failed 0`. The page will scroll through the questions while it works.
 6. Scroll through the form, fix anything you want to change (especially the lecturer name), then **Submit**.
+
 
 
 ## FAQ
